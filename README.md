@@ -2,6 +2,9 @@
 
 **English** | [Türkçe](README.tr.md)
 
+<p align="center"><img src="docs/pentrix-front.jpg" height="420"> <img src="docs/pentrix-wiring.jpg" height="420"></p>
+<p align="center"><i>The finished device (left) and the first bench test with loose wires (right).</i></p>
+
 <p align="center"><img src="docs/wiring.png" width="760"></p>
 
 <p align="center"><b>A Flipper-style multi-radio gadget you can build from cheap, easy-to-find modules, with every pin and every pitfall documented.</b></p>

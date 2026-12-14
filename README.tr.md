@@ -2,6 +2,9 @@
 
 [English](README.md) | **Türkçe**
 
+<p align="center"><img src="docs/pentrix-front.jpg" height="420"> <img src="docs/pentrix-wiring.jpg" height="420"></p>
+<p align="center"><i>Bitmiş cihaz (solda) ve kabloları açıkta ilk masa testi (sağda).</i></p>
+
 <p align="center"><img src="docs/wiring.png" width="760"></p>
 
 <p align="center"><b>Ucuz ve kolay bulunan modüllerle yapılan, Flipper benzeri çok radyolu bir cihaz. Her pini ve her tuzağı belgelendi.</b></p>
